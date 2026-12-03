@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Korea Life | 我的韩国留学生活</title>
+  <meta name="description" content="My Korea Life - 我的韩国留学生活个人网站，记录大邱大学留学生活、学习计划与韩国城市探索。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 顶部固定导航栏 / 상단 고정 내비게이션 바 -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="主导航" data-i18n-aria="nav.mainAria">
+      <a href="#home" class="brand" aria-label="My Korea Life">
+        <span class="brand-mark" aria-hidden="true">MK</span>
+        <span class="brand-text">
+          <span class="brand-title">My Korea Life</span>
+          <span class="brand-subtitle" data-i18n="brand.subtitle">我的韩国留学生活</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home" data-i18n="nav.home">首页</a></li>
+        <li><a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">关于我</a></li>
+        <li><a href="#study-abroad" class="nav-link" data-section="study-abroad" data-i18n="nav.studyAbroad">留学生活</a></li>
+        <li><a href="#study-planner" class="nav-link" data-section="study-planner" data-i18n="nav.planner">学习计划</a></li>
+        <li><a href="#travel" class="nav-link" data-section="travel" data-i18n="nav.travel">韩国旅行</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">联系方式</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          id="langToggle"
+          class="lang-toggle"
+          aria-label="切换语言"
+          data-i18n-aria="nav.langAria"
+        >
+          <span class="lang-option active" data-lang-badge="zh">中文</span>
+          <span class="lang-divider" aria-hidden="true">/</span>
+          <span class="lang-option" data-lang-badge="ko">한국어</span>
+        </button>
+
+        <button
+          type="button"
+          id="menuToggle"
+          class="menu-toggle"
+          aria-label="打开导航菜单"
+          aria-expanded="false"
+          aria-controls="navLinks"
+          data-i18n-aria="nav.menuAria"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. 首页 / 홈 -->
+    <section id="home" class="hero-section">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <span class="shape shape-1"></span>
+        <span class="shape shape-2"></span>
+        <span class="shape shape-grid"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span data-i18n="home.badge">Vibe Coding 课程个人作品集 · 韩国大邱</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="title-en">My Korea Life</span>
+            <span class="title-local" data-i18n="home.titleLocal">我的韩国留学生活</span>
+          </h1>
+
+          <p class="hero-welcome" data-i18n="home.welcome">
+            你好！欢迎来到我的韩国留学个人主页。我是一名来自中国的留学生，目前在韩国大邱大学学习。这里记录着我的校园日常、语言与编程学习计划，以及对韩国城市的探索指南。
+          </p>
+
+          <div class="hero-cta">
+            <a href="#study-planner" class="btn btn-primary" data-i18n="home.ctaPlanner">查看学习计划</a>
+            <a href="#about" class="btn btn-secondary" data-i18n="home.ctaAbout">了解更多关于我</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <span class="highlight-label" data-i18n="home.statLocationLabel">当前城市</span>
+              <strong class="highlight-value" data-i18n="home.statLocationValue">韩国 · 大邱</strong>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-label" data-i18n="home.statSchoolLabel">就读院校</span>
+              <strong class="highlight-value" data-i18n="home.statSchoolValue">大邱大学</strong>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-label" data-i18n="home.statFocusLabel">核心主题</span>
+              <strong class="highlight-value" data-i18n="home.statFocusValue">留学 · 学习 · 旅行</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- 首屏精致视觉卡片 / 히어로 비주얼 카드 (无外部图片依赖) -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="visual-card visual-main">
+            <div class="visual-header">
+              <span class="window-dots">
+                <i></i><i></i><i></i>
+              </span>
+              <span class="visual-tag" data-i18n="home.visualTag">留学手记 · 2026</span>
+            </div>
+
+            <div class="visual-illustration">
+              <svg viewBox="0 0 360 200" class="campus-svg" role="img" aria-label="大邱大学校园插画" data-i18n-aria="home.campusSvgAria">
+                <defs>
+                  <linearGradient id="skyGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#1e3a8a" />
+                    <stop offset="100%" stop-color="#3b82f6" />
+                  </linearGradient>
+                  <linearGradient id="hillGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#0f172a" stop-opacity="0.5" />
+                    <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9" />
+                  </linearGradient>
+                </defs>
+                <rect width="360" height="200" rx="14" fill="url(#skyGrad)" />
+                <circle cx="290" cy="48" r="24" fill="#93c5fd" opacity="0.35" />
+                <circle cx="290" cy="48" r="14" fill="#e0f2fe" opacity="0.8" />
+                <path d="M0 155 Q90 115 185 142 T360 130 L360 200 L0 200 Z" fill="url(#hillGrad)" />
+                <!-- 校园建筑轮廓 -->
+                <rect x="44" y="96" width="84" height="72" rx="4" fill="#e2e8f0" opacity="0.92" />
+                <rect x="138" y="76" width="102" height="92" rx="4" fill="#ffffff" />
+                <rect x="250" y="106" width="66" height="62" rx="4" fill="#cbd5e1" opacity="0.9" />
+                <polygon points="130,76 189,50 248,76" fill="#1d4ed8" />
+                <!-- 窗户 -->
+                <g fill="#3b82f6" opacity="0.65">
+                  <rect x="58" y="110" width="14" height="14" rx="2" />
+                  <rect x="82" y="110" width="14" height="14" rx="2" />
+                  <rect x="106" y="110" width="14" height="14" rx="2" />
+                  <rect x="58" y="134" width="14" height="14" rx="2" />
+                  <rect x="82" y="134" width="14" height="14" rx="2" />
+                  <rect x="156" y="94" width="16" height="16" rx="2" />
+                  <rect x="181" y="94" width="16" height="16" rx="2" />
+                  <rect x="206" y="94" width="16" height="16" rx="2" />
+                  <rect x="156" y="120" width="16" height="16" rx="2" />
+                  <rect x="181" y="120" width="16" height="16" rx="2" />
+                  <rect x="206" y="120" width="16" height="16" rx="2" />
+                  <rect x="266" y="120" width="14" height="14" rx="2" />
+                  <rect x="288" y="120" width="14" height="14" rx="2" />
+                </g>
+                <rect x="178" y="144" width="22" height="24" rx="2" fill="#1e3a8a" />
+              </svg>
+            </div>
+
+            <div class="visual-footer">
+              <div>
+                <p class="visual-caption-title" data-i18n="home.visualTitle">大邱大学校园生活</p>
+                <p class="visual-caption-sub" data-i18n="home.visualSub">语言提升 · 技术探索 · 跨文化体验</p>
+              </div>
+              <span class="visual-pill" data-i18n="home.visualPill">中 / 한 双语</span>
+            </div>
+          </div>
+
+          <div class="visual-float float-top">
+            <span class="float-icon">KR</span>
+            <div>
+              <strong data-i18n="home.floatLangTitle">双语切换</strong>
+              <small data-i18n="home.floatLangSub">简体中文 &amp; 한국어</small>
+            </div>
+          </div>
+
+          <div class="visual-float float-bottom">
+            <span class="float-icon">✓</span>
+            <div>
+              <strong data-i18n="home.floatPlanTitle">学习进度追踪</strong>
+              <small data-i18n="home.floatPlanSub">本地自动保存</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 关于我 / 나에 대해 -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="about.eyebrow">ABOUT ME</span>
+          <h2 class="section-title" data-i18n="about.title">关于我</h2>
+          <p class="section-subtitle" data-i18n="about.subtitle">
+            从中国来到韩国大邱大学求学，在跨文化环境中不断学习与成长。
+          </p>
+        </div>
+
+        <div class="about-layout">
+          <!-- 左侧个人名片 -->
+          <article class="about-profile-card reveal">
+            <div class="avatar-box" aria-hidden="true">
+              <div class="avatar-circle">
+                <svg viewBox="0 0 80 80" width="64" height="64">
+                  <circle cx="40" cy="30" r="14" fill="#ffffff" opacity="0.92" />
+                  <path d="M16 68 C16 52, 64 52, 64 68" fill="#ffffff" opacity="0.92" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="profile-name" data-i18n="about.profileName">来自中国的在韩留学生</h3>
+            <p class="profile-meta" data-i18n="about.profileMeta">韩国 · 大邱大学在读（个人信息占位可替换）</p>
+            <p class="profile-bio" data-i18n="about.profileBio">
+              目前在韩国大邱大学学习，正在通过系统化的课程与日常实践，提升跨语言沟通能力与数字工具应用能力。这个网站作为大学 Vibe Coding 课程作业，用于集中展示我的留学生活、学习管理与城市探索记录。
+            </p>
+            <div class="profile-tags">
+              <span class="tag" data-i18n="about.tag1">中国留学生</span>
+              <span class="tag" data-i18n="about.tag2">大邱大学</span>
+              <span class="tag" data-i18n="about.tag3">Vibe Coding 学习者</span>
+            </div>
+          </article>
+
+          <!-- 右侧四维信息卡片 -->
+          <div class="about-cards-grid">
+            <article class="info-card reveal">
+              <div class="card-icon" aria-hidden="true">01</div>
+              <h3 class="card-title" data-i18n="about.introTitle">个人简介</h3>
+              <p class="card-text" data-i18n="about.introText">
+                来自中国的大学生，性格踏实，喜欢用结构化的方式规划日常学习与生活。姓名、年级等具体个人资料暂以占位说明呈现，后续可根据展示需要补充。
+              </p>
+            </article>
+
+            <article class="info-card reveal">
+              <div class="card-icon" aria-hidden="true">02</div>
+              <h3 class="card-title" data-i18n="about.eduTitle">教育背景</h3>
+              <p class="card-text" data-i18n="about.eduText">
+                现就读于韩国大邱大学（Daegu University）。具体主修专业、入学年份与学业成绩暂未公开，此处保留为“专业方向与学期信息待补充”占位区域。
+              </p>
+            </article>
+
+            <article class="info-card reveal">
+              <div class="card-icon" aria-hidden="true">03</div>
+              <h3 class="card-title" data-i18n="about.interestTitle">学习兴趣</h3>
+              <p class="card-text" data-i18n="about.interestText">
+                热衷于韩语与英语的双语学习，同时积极练习 Python 编程与网页开发基础，探索如何借助 AI 与编程工具提升学习效率。
+              </p>
+            </article>
+
+            <article class="info-card reveal">
+              <div class="card-icon" aria-hidden="true">04</div>
+              <h3 class="card-title" data-i18n="about.goalTitle">未来目标</h3>
+              <p class="card-text" data-i18n="about.goalText">
+                希望顺利完成在韩学业，打好中韩英多语言沟通与编程实践基础，积累更多独立开发小项目的经验，并在未来拓展国际化的职业发展方向。
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 留学生活 / 유학 생활 -->
+    <section id="study-abroad" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="study.eyebrow">STUDY ABROAD</span>
+          <h2 class="section-title" data-i18n="study.title">留学生活</h2>
+          <p class="section-subtitle" data-i18n="study.subtitle">
+            围绕校园环境、宿舍日常、课堂学习与生活点滴，记录在韩国大邱的留学片段。
+          </p>
+        </div>
+
+        <div class="cards-grid study-grid">
+          <!-- 卡片 1: 大学校园 -->
+          <article class="media-card reveal">
+            <div class="card-banner banner-campus" aria-hidden="true">
+              <svg viewBox="0 0 240 120" class="banner-svg">
+                <rect x="28" y="42" width="184" height="58" rx="6" fill="rgba(255,255,255,0.16)" />
+                <polygon points="120,18 20,46 220,46" fill="rgba(255,255,255,0.28)" />
+                <rect x="52" y="56" width="24" height="28" rx="3" fill="rgba(255,255,255,0.75)" />
+                <rect x="108" y="56" width="24" height="44" rx="3" fill="rgba(255,255,255,0.9)" />
+                <rect x="164" y="56" width="24" height="28" rx="3" fill="rgba(255,255,255,0.75)" />
+              </svg>
+              <span class="banner-badge" data-i18n="study.campusBadge">校园风光</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title" data-i18n="study.campusTitle">大邱大学校园</h3>
+              <p class="card-text" data-i18n="study.campusText">
+                开阔的校园空间、绿树成荫的步行道与安静的图书馆，为日常上课和自习提供了舒适的学习环境。
+              </p>
+              <span class="card-meta" data-i18n="study.campusMeta">图书馆 · 教学楼 · 校园步道</span>
+            </div>
+          </article>
+
+          <!-- 卡片 2: 宿舍生活 -->
+          <article class="media-card reveal">
+            <div class="card-banner banner-dorm" aria-hidden="true">
+              <svg viewBox="0 0 240 120" class="banner-svg">
+                <rect x="42" y="28" width="156" height="72" rx="10" fill="rgba(255,255,255,0.18)" />
+                <rect x="62" y="46" width="46" height="32" rx="4" fill="rgba(255,255,255,0.8)" />
+                <rect x="132" y="46" width="46" height="32" rx="4" fill="rgba(255,255,255,0.55)" />
+                <circle cx="176" cy="24" r="10" fill="rgba(255,255,255,0.7)" />
+              </svg>
+              <span class="banner-badge" data-i18n="study.dormBadge">住宿日常</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title" data-i18n="study.dormTitle">宿舍与独立生活</h3>
+              <p class="card-text" data-i18n="study.dormText">
+                在宿舍生活中学着合理安排作息、整理房间与处理日常琐事，也逐渐适应了跨文化交流与独立生活节奏。
+              </p>
+              <span class="card-meta" data-i18n="study.dormMeta">规律作息 · 独立管理 · 宿舍交流</span>
+            </div>
+          </article>
+
+          <!-- 卡片 3: 日常学习 -->
+          <article class="media-card reveal">
+            <div class="card-banner banner-learning" aria-hidden="true">
+              <svg viewBox="0 0 240 120" class="banner-svg">
+                <rect x="38" y="26" width="164" height="68" rx="8" fill="rgba(255,255,255,0.18)" />
+                <path d="M62 48 H150 M62 62 H178 M62 76 H128" stroke="rgba(255,255,255,0.85)" stroke-width="5" stroke-linecap="round" />
+                <circle cx="178" cy="48" r="7" fill="#93c5fd" />
+              </svg>
+              <span class="banner-badge" data-i18n="study.learningBadge">课堂学习</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title" data-i18n="study.learningTitle">日常学习与课堂</h3>
+              <p class="card-text" data-i18n="study.learningText">
+                白天参与大学课程与小组讨论，课后在自习室整理笔记、练习韩语表达，并逐步完成编程与网页课程作业。
+              </p>
+              <span class="card-meta" data-i18n="study.learningMeta">专业课程 · 笔记整理 · 编程练习</span>
+            </div>
+          </article>
+
+          <!-- 卡片 4: 韩国日常生活 -->
+          <article class="media-card reveal">
+            <div class="card-banner banner-life" aria-hidden="true">
+              <svg viewBox="0 0 240 120" class="banner-svg">
+                <circle cx="80" cy="60" r="28" fill="rgba(255,255,255,0.2)" />
+                <circle cx="136" cy="54" r="34" fill="rgba(255,255,255,0.26)" />
+                <path d="M52 94 Q120 72 188 94" stroke="rgba(255,255,255,0.85)" stroke-width="4" fill="none" stroke-linecap="round" />
+              </svg>
+              <span class="banner-badge" data-i18n="study.lifeBadge">生活体验</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title" data-i18n="study.lifeTitle">校园饮食与生活</h3>
+              <p class="card-text" data-i18n="study.lifeText">
+                从校内食堂到周边咖啡馆，在学习之余体验韩国本地饮食文化与便利店日常，让留学生活更加充实立体。
+              </p>
+              <span class="card-meta" data-i18n="study.lifeMeta">校园食堂 · 咖啡自习 · 日常探索</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 学习计划 / 학습 플래너 -->
+    <section id="study-planner" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="planner.eyebrow">STUDY PLANNER</span>
+          <h2 class="section-title" data-i18n="planner.title">学习计划</h2>
+          <p class="section-subtitle" data-i18n="planner.subtitle">
+            围绕韩语、英语和 Python 制定阶段性学习任务，支持新增、勾选完成与删除，数据自动保存于浏览器本地。
+          </p>
+        </div>
+
+        <!-- 总体进度卡片 -->
+        <div class="planner-summary reveal">
+          <div class="summary-info">
+            <div>
+              <h3 class="summary-title" data-i18n="planner.overallTitle">整体学习进度</h3>
+              <p class="summary-stats" id="overallStatsText">已完成 0 / 0 项任务</p>
+            </div>
+            <div class="summary-percent-box">
+              <span class="summary-percent" id="overallPercent">0%</span>
+            </div>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="overallProgressBarWrap">
+            <div class="progress-fill" id="overallProgressBar"></div>
+          </div>
+
+          <!-- 添加任务表单 -->
+          <form id="taskForm" class="task-form" novalidate>
+            <div class="form-group category-select-group">
+              <label for="taskCategory" class="sr-only" data-i18n="planner.categoryLabel">选择分类</label>
+              <select id="taskCategory" class="form-select">
+                <option value="korean" data-i18n="planner.catKorean">韩语</option>
+                <option value="english" data-i18n="planner.catEnglish">英语</option>
+                <option value="python" data-i18n="planner.catPython">Python</option>
+              </select>
+            </div>
+
+            <div class="form-group task-input-group">
+              <label for="taskInput" class="sr-only" data-i18n="planner.inputLabel">输入学习任务</label>
+              <input
+                type="text"
+                id="taskInput"
+                class="form-input"
+                maxlength="120"
+                placeholder="输入新的学习任务，例如：背诵 20 个韩语词汇"
+                data-i18n-placeholder="planner.inputPlaceholder"
+              />
+            </div>
+
+            <button type="submit" class="btn btn-primary add-task-btn" data-i18n="planner.addBtn">添加任务</button>
+          </form>
+
+          <div class="planner-toolbar">
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            <button type="button" id="resetTasksBtn" class="btn-text" data-i18n="planner.resetBtn">恢复默认示例任务</button>
+          </div>
+        </div>
+
+        <!-- 三个学习分类卡片 -->
+        <div class="planner-columns">
+          <!-- 韩语 -->
+          <article class="planner-card reveal" data-category="korean">
+            <div class="planner-card-head">
+              <div>
+                <span class="cat-badge cat-korean">KR</span>
+                <h3 class="planner-cat-title" data-i18n="planner.catKorean">韩语</h3>
+              </div>
+              <span class="cat-progress-text" id="stats-korean">0 / 0 · 0%</span>
+            </div>
+            <div class="mini-progress-track">
+              <div class="mini-progress-fill" id="bar-korean"></div>
+            </div>
+            <ul class="task-list" id="list-korean"></ul>
+          </article>
+
+          <!-- 英语 -->
+          <article class="planner-card reveal" data-category="english">
+            <div class="planner-card-head">
+              <div>
+                <span class="cat-badge cat-english">EN</span>
+                <h3 class="planner-cat-title" data-i18n="planner.catEnglish">英语</h3>
+              </div>
+              <span class="cat-progress-text" id="stats-english">0 / 0 · 0%</span>
+            </div>
+            <div class="mini-progress-track">
+              <div class="mini-progress-fill" id="bar-english"></div>
+            </div>
+            <ul class="task-list" id="list-english"></ul>
+          </article>
+
+          <!-- Python -->
+          <article class="planner-card reveal" data-category="python">
+            <div class="planner-card-head">
+              <div>
+                <span class="cat-badge cat-python">PY</span>
+                <h3 class="planner-cat-title" data-i18n="planner.catPython">Python</h3>
+              </div>
+              <span class="cat-progress-text" id="stats-python">0 / 0 · 0%</span>
+            </div>
+            <div class="mini-progress-track">
+              <div class="mini-progress-fill" id="bar-python"></div>
+            </div>
+            <ul class="task-list" id="list-python"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 韩国旅行 / 한국 여행 -->
+    <section id="travel" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="travel.eyebrow">KOREA TRAVEL</span>
+          <h2 class="section-title" data-i18n="travel.title">韩国旅行</h2>
+          <p class="section-subtitle" data-i18n="travel.subtitle">
+            整理了首尔、釜山与大邱三座代表性韩国城市的风貌简介与旅行特色，作为后续探索韩国的参考指南。
+          </p>
+        </div>
+
+        <div class="cards-grid travel-grid">
+          <!-- 首尔 -->
+          <article class="travel-card reveal">
+            <div class="travel-cover cover-seoul" aria-hidden="true">
+              <div class="cover-overlay">
+                <span class="city-code">SEOUL</span>
+                <svg viewBox="0 0 120 80" class="city-icon">
+                  <rect x="57" y="12" width="6" height="54" rx="2" fill="#ffffff" opacity="0.9" />
+                  <polygon points="48,30 72,30 66,40 54,40" fill="#93c5fd" />
+                  <circle cx="60" cy="24" r="6" fill="#ffffff" />
+                  <path d="M20 66 H100" stroke="rgba(255,255,255,0.6)" stroke-width="3" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+            <div class="travel-body">
+              <div class="travel-title-row">
+                <h3 class="card-title" data-i18n="travel.seoulName">首尔</h3>
+                <span class="travel-tag" data-i18n="travel.seoulTag">首都都市</span>
+              </div>
+              <p class="card-text" data-i18n="travel.seoulDesc">
+                韩国的首都与文化中心，传统宫殿建筑与现代摩天大楼、繁华商圈交相辉映，交通网络发达，适合深入感受韩国历史与都市活力。
+              </p>
+              <div class="travel-features">
+                <span class="feature-label" data-i18n="travel.featureLabel">旅行特色</span>
+                <p class="feature-text" data-i18n="travel.seoulFeature">
+                  景福宫与北村韩屋、汉江公园夜景、弘大与明洞文化街区。
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 釜山 -->
+          <article class="travel-card reveal">
+            <div class="travel-cover cover-busan" aria-hidden="true">
+              <div class="cover-overlay">
+                <span class="city-code">BUSAN</span>
+                <svg viewBox="0 0 120 80" class="city-icon">
+                  <path d="M16 54 Q38 42 60 54 T104 54" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round" />
+                  <path d="M24 64 Q46 54 68 64 T100 64" stroke="#93c5fd" stroke-width="3" fill="none" stroke-linecap="round" />
+                  <circle cx="84" cy="26" r="10" fill="rgba(255,255,255,0.85)" />
+                </svg>
+              </div>
+            </div>
+            <div class="travel-body">
+              <div class="travel-title-row">
+                <h3 class="card-title" data-i18n="travel.busanName">釜山</h3>
+                <span class="travel-tag" data-i18n="travel.busanTag">海滨港城</span>
+              </div>
+              <p class="card-text" data-i18n="travel.busanDesc">
+                韩国著名的沿海港口城市，拥有开阔的海滩、依山而建的彩色村落与海鲜市场，整体节奏比首都更加舒缓悠闲。
+              </p>
+              <div class="travel-features">
+                <span class="feature-label" data-i18n="travel.featureLabel">旅行特色</span>
+                <p class="feature-text" data-i18n="travel.busanFeature">
+                  海云台与广安里海岸线、甘川文化村阶梯建筑、海港海鲜美食。
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 大邱 -->
+          <article class="travel-card reveal">
+            <div class="travel-cover cover-daegu" aria-hidden="true">
+              <div class="cover-overlay">
+                <span class="city-code">DAEGU</span>
+                <svg viewBox="0 0 120 80" class="city-icon">
+                  <polygon points="20,64 50,28 80,64" fill="rgba(255,255,255,0.75)" />
+                  <polygon points="52,64 78,34 104,64" fill="rgba(147,197,253,0.85)" />
+                  <circle cx="34" cy="26" r="7" fill="rgba(255,255,255,0.8)" />
+                </svg>
+              </div>
+            </div>
+            <div class="travel-body">
+              <div class="travel-title-row">
+                <h3 class="card-title" data-i18n="travel.daeguName">大邱</h3>
+                <span class="travel-tag" data-i18n="travel.daeguTag">求学所在</span>
+              </div>
+              <p class="card-text" data-i18n="travel.daeguDesc">
+                位于韩国东南部庆尚道地区的盆地城市，兼具浓厚的学院氛围与近代胡同文化，也是我目前留学生活的所在城市。
+              </p>
+              <div class="travel-features">
+                <span class="feature-label" data-i18n="travel.featureLabel">旅行特色</span>
+                <p class="feature-text" data-i18n="travel.daeguFeature">
+                  八公山自然风光、近代文化胡同、东城路商圈与咖啡文化。
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 联系方式 / 연락처 -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="contact.eyebrow">CONTACT</span>
+          <h2 class="section-title" data-i18n="contact.title">联系方式</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle">
+            感谢浏览我的韩国留学个人网站。以下联系信息均为课程作业占位示例，后续可按需替换为真实信息。
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info-grid">
+            <article class="contact-card reveal">
+              <div class="contact-icon" aria-hidden="true">@</div>
+              <div>
+                <h3 class="contact-label" data-i18n="contact.emailLabel">电子邮箱（占位）</h3>
+                <p class="contact-value" data-i18n="contact.emailValue">待补充：可填写个人或校园联系邮箱</p>
+              </div>
+            </article>
+
+            <article class="contact-card reveal">
+              <div class="contact-icon" aria-hidden="true">DU</div>
+              <div>
+                <h3 class="contact-label" data-i18n="contact.locationLabel">所在学校与城市</h3>
+                <p class="contact-value" data-i18n="contact.locationValue">韩国大邱 · 大邱大学（Daegu University）</p>
+              </div>
+            </article>
+
+            <article class="contact-card reveal">
+              <div class="contact-icon" aria-hidden="true">SNS</div>
+              <div>
+                <h3 class="contact-label" data-i18n="contact.socialLabel">社交与主页（占位）</h3>
+                <p class="contact-value" data-i18n="contact.socialValue">待补充：可放置个人作品集、博客或代码仓库链接</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- 静态展示用留言表单 -->
+          <form id="contactForm" class="contact-form-card reveal" novalidate>
+            <h3 class="contact-form-title" data-i18n="contact.formTitle">发送留言（界面示例）</h3>
+            <p class="contact-form-note" data-i18n="contact.formNote">
+              提示：本站为纯前端静态网页，未连接后端服务器，点击发送仅在本地展示提示效果。
+            </p>
+
+            <div class="contact-form-row">
+              <label for="visitorName" class="field-label" data-i18n="contact.nameLabel">你的称呼</label>
+              <input
+                type="text"
+                id="visitorName"
+                class="form-input"
+                placeholder="请输入称呼"
+                data-i18n-placeholder="contact.namePlaceholder"
+              />
+            </div>
+
+            <div class="contact-form-row">
+              <label for="visitorMsg" class="field-label" data-i18n="contact.msgLabel">留言内容</label>
+              <textarea
+                id="visitorMsg"
+                rows="3"
+                class="form-textarea"
+                placeholder="欢迎留下对网站的建议或交流内容"
+                data-i18n-placeholder="contact.msgPlaceholder"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" data-i18n="contact.sendBtn">模拟发送留言</button>
+            <p class="contact-feedback" id="contactFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 / 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">
+        <strong>My Korea Life</strong> · <span data-i18n="footer.desc">我的韩国留学生活（Vibe Coding 课程作业）</span>
+      </p>
+      <p class="footer-note" data-i18n="footer.note">
+        使用 HTML5 · CSS3 · 原生 JavaScript 构建 · 支持简体中文与韩语切换
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
